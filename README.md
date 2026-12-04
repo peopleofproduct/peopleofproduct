@@ -19,6 +19,12 @@ open source, because the city's money deserves a friendly neighbourhood watch.
 
 [**Product City**](https://theproduct.city) — the only social AI app you need for your career growth in industry 5.0.
 
+| Product | What it does |
+| ------- | ------------ |
+| ████████ | in the workshop — launching soon |
+| ████████ | in the workshop — launching soon |
+| ████████ | in the workshop — launching soon |
+
 ---
 
 Find us: [Website](https://theproduct.city) · [LinkedIn](https://www.linkedin.com/company/people-of-product) · [X](https://x.com/PeopleOfProduct)
