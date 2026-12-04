@@ -9,7 +9,7 @@ open source, because the city's money deserves a friendly neighbourhood watch.
 
 | Project | What it does |
 | ------- | ------------ |
-| [**kaal git**](https://github.com/peopleofproduct/kaal) | Shadow-Git time machine for AI coding agents — rewind the runaway agent, hand off context to the next. Apache-2.0 |
+| [**kaal git**](https://github.com/peopleofproduct/kaal) | Time machine for AI coding agents — rewind, attribute, hand off. Apache-2.0 |
 | [**PayRekha**](https://github.com/peopleofproduct/payrekha) | Payout firewall for Indian BFSI — no matching intent, no payout. Apache-2.0 |
 | [**Krediwall**](https://github.com/peopleofproduct/krediwall) | Fraud check for credit-funded UPI — verdicts before the money moves. Apache-2.0 |
 | [**Panini**](https://github.com/peopleofproduct/Panini) | Free, zero-dependency grammar engine for Indian bank narrations — ReBIT v2.0 AA + OCEN 4.0 |
